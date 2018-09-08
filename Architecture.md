@@ -19,11 +19,10 @@ Currently, there are two directions to go: traditional SOA and Microservices arc
 ### 1
 ### 2
 
+### List of microservices for Tiki2
 Got it! Now, let's take a look at the requirements to see what we have.
 1. Business capabilities
 2. Technical capabilities
-
-### List of microservices for Tiki2
 
 ## Microservice collaboration
 ### 1
